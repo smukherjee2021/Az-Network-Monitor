@@ -1,1 +1,0 @@
-[{"path": ["dc1", "er", "gwer"], "k": "BGP", "n": 2, "label": "BGP over ExpressRoute"}, {"path": ["kol", "vpn", "gwvpn"], "k": "LINK", "n": 3, "label": "IPsec tunnel", "state": "degraded"}, {"path": ["mum", "sdw", "sdnva"], "k": "LINK", "n": 3, "label": "SD-WAN overlay", "state": "degraded"}]
